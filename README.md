@@ -34,7 +34,7 @@ For data harmonization we use the `ricu` tool written in the R programming langu
 
 ### Citations
 
-The medRxiv preview of [A Foundation Model for Intensive Care: Unlocking Generalization across Tasks and Domains at Scale](https://www.medrxiv.org/content/10.1101/2025.07.25.25331635v1):
+The medRxiv preview of [A Foundation Model for Intensive Care: Unlocking Generalization across Tasks and Domains at Scale](https://www.medrxiv.org/content/10.1101/2025.07.25.25331635v2):
 ```
 @article {burger2026icarefm,
 	author = {Burger, Manuel and Chopard, Daphne and Lichtner, Gregor and Londschien, Malte and Sergeev, Fedor and Fuchs, Moritz and Yeche, Hugo and Kuznetsova, Rita and Faltys, Martin and Gerdes, Eike and Leshetkina, Polina and Christ, Micha and Schanz, Moritz and Goebel, Nora and Buehlmann, Peter and Gruenewald, Elias and Balzer, Felix and Raetsch, Gunnar},
