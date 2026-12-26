@@ -8,6 +8,7 @@ This is the root repository for ICareFM. We provide an overview of the associate
 
 ## News
 
+- December 22. 2026: [pricu](https://github.com/ratschlab/pricu), our Python package for harmonized ICU data, released with a [preprint on arXiv](https://arxiv.org/abs/2612.31738)
 - April 2. 2026: Full preprint of ICareFM model and dataset released on medRxiv: [A Foundation Model for Intensive Care: Unlocking Generalization across Tasks and Domains at Scale](https://www.medrxiv.org/content/10.1101/2025.07.25.25331635v2)
 - December 1. 2025: Spotlight Talk and Best Findings Paper Award at ML4H in San Diego
 - August 20. 2025: Preview version of 'A Foundation Model for Intensive Care: Unlocking Generalization across Tasks and Domains at Scale' posted on medRxiv
@@ -18,9 +19,8 @@ This is the root repository for ICareFM. We provide an overview of the associate
 We are working hard to create an easy to access and one-click-download version of our large-scale multi-center harmonized dataset available on the
 [Physionet](https://physionet.org/) platform. Watch this space for news on this development and effort.
 
-For data harmonization we use the `ricu` tool written in the R programming language:
-- We are working on a python version of the `ricu` tool: `{tbd}`
-- Our extended fork of the `ricu` data harmonization tool: `{tbd}`
+For data harmonization we use the `ricu` tool written in the R programming language, now also available in Python:
+- `pricu`, our Python port of `ricu`, including concepts added for ICareFM: https://github.com/ratschlab/pricu ([documentation](https://pricu.readthedocs.io))
 - Original data harmonization tool `ricu` source repository: https://github.com/eth-mds/ricu
 
 ## Model
@@ -63,7 +63,18 @@ Workshop Paper highlighting early progress on creating a large-scale harmonized 
 
 #### Please also cite:
 
-If you use our work on data harmonization please consider citing the original authors work on the `ricu` package:
+If you use our work on data harmonization please consider citing `pricu` and the original authors' work on the `ricu` package:
+```
+@misc{burger2026pricu,
+  title         = {pricu: a Python interface to harmonized intensive care data},
+  author        = {Burger, Manuel and R{\"a}tsch, Gunnar},
+  year          = {2026},
+  eprint        = {2612.31738},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.DB},
+  url           = {https://arxiv.org/abs/2612.31738}
+}
+```
 ```
 @article{bennett2023ricu,
   title={ricu: R’s interface to intensive care data},
